@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-subscription",
   "description": "Subscriptions for Symfony: an account on a plan, what it may still consume as the application measures it, refused once spent",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -22,7 +22,7 @@
     "symfony/http-kernel": "^7.4 || ^8.0",
     "symfony/security-core": "^7.4 || ^8.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-security": ">=5.0.0",
+    "wexample/symfony-security": ">=6.0.0",
     "wexample/symfony-activity": ">=5.0.0"
   },
   "require-dev": {
