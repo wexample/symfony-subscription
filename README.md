@@ -1,6 +1,6 @@
 # symfony-subscription
 
-Version: 2.0.5
+Version: 2.0.6
 
 Subscriptions for Symfony: an account on a plan, what it may still consume as the application measures it, refused once spent
 
