@@ -41,8 +41,5 @@
     "install": {
       "bundle_env": "all"
     }
-  },
-  "suggest": {
-    "wexample/symfony-activity": "Keeps the subscription facts of each account — plans started, refusals — as its history"
   }
 }
